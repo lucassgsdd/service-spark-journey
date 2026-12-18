@@ -1,0 +1,107 @@
+[
+  {
+    "capability": "code",
+    "source": "HTML completo enviado",
+    "outcome": "Preservar documento e scripts originais",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schema",
+    "source": "Nenhuma chamada de dados no HTML",
+    "outcome": "Não necessário",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "Conteúdo estático embutido",
+    "outcome": "Preservar conteúdo",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "auth identities",
+    "source": "Sem autenticação",
+    "outcome": "Não necessário",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "authorization",
+    "source": "Página pública",
+    "outcome": "Preservar",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Imagens embutidas no HTML",
+    "outcome": "Preservar imagens originais",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Fonts, WhatsApp, Instagram e email",
+    "outcome": "Preservar links originais",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "public endpoints",
+    "source": "Página única",
+    "outcome": "Disponibilizar no aplicativo web",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "callbacks",
+    "source": "Ausentes",
+    "outcome": "Não necessário",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "webhooks",
+    "source": "Ausentes",
+    "outcome": "Não necessário",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "Ausentes",
+    "outcome": "Não necessário",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "secrets",
+    "source": "Ausentes",
+    "outcome": "Não necessário",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "Não há site publicado informado",
+    "outcome": "Prévia local sem alterar destino de links",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "verification",
+    "source": "Menu, carrosséis, âncoras e acordeões",
+    "outcome": "Testar no navegador",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "testimonial videos",
+    "source": "Dois elementos de vídeo sem src ou source, marcados tvideo--poster no original",
+    "outcome": "Preservar exibição apenas das fotos, como no HTML enviado",
+    "status": "source_limitation",
+    "next_action": "Enviar arquivos de vídeo caso queira habilitar reprodução"
+  }
+]
