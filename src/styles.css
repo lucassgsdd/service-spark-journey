@@ -149,8 +149,11 @@
     border-color: var(--color-border);
   }
 
-  body {
-    background-color: var(--color-background);
+  html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+    background-color: #080706;
     color: var(--color-foreground);
   }
 }

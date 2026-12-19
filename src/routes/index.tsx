@@ -17,10 +17,10 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <iframe
-      src="/allure.html?v=20261218-revisao-dourado"
+      src="/allure.html?v=20261219-estabilidade-mobile"
       title="Allure Agency"
       allow="fullscreen"
-      style={{ position: "fixed", inset: 0, width: "100%", height: "100%", border: 0 }}
+      style={{ position: "fixed", inset: 0, width: "100%", height: "100%", border: 0, background: "#080706" }}
     />
   );
 }
